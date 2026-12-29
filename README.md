@@ -9,7 +9,7 @@ Je kunt ook tegen elkaar racen: tegelijk, of om de beurt tegen elkaars rit. Alle
 
 In deze map staat alleen wat je nodig hebt om te spelen: de app, het spel zelf en de lijst waarmee de app nieuwe versies herkent. Die lijst (`versie.txt`) is ondertekend; de app gebruikt alleen bestanden die precies kloppen met een echte handtekening.
 
-Versie 2.0, 29 december 2026. Controlegetal (SHA-256) van `Bergaf-2.0.apk`:
+Versie 2.1, 29 december 2026. Controlegetal (SHA-256) van `Bergaf-2.0.apk`:
 `932a3674717efb9e5fde95bc28b34ccb2f07fd781736dda59f7d0bb4d7d67d54`
 
 ## Bronnen
