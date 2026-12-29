@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' wss://bergaf.bergaf-mtb.workers.dev; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<title>BERGAF</title>
+<meta name="description" content="BERGAF, een mountainbikespel in de eerste persoon. Tijdritten op 21 afdalingen met echte traillijnen en hoogtes in Livigno (Mottolino en Carosello 3000), het Zwarte Woud, Moab en Whistler. Met tussentijden, medailles, een schim om tegen te racen en een 3D-kaart als keuzemenu. Voor Android-telefoons, vouwtelefoons en de browser.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#06171b">
+<link rel="stylesheet" href="spel.css">
+</head>
+<body class="laden">
+<div id="beeld"><canvas id="doek"></canvas></div>
+<div id="kaartlaag" class="laag" style="display:none"></div>
+<div id="menu" class="laag"></div>
+<div id="hud" class="laag"></div>
+<div id="raak" class="laag"></div>
+<div id="film" class="laag"></div>
+<div id="over" class="laag"></div>
+<div id="laad" class="laag"></div>
+<script src="spel.js"></script>
+</body>
+</html>
